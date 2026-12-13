@@ -1,4 +1,6 @@
 # Conner
+
+Game iv been planning on making with my brother for a while since i'm finally learning how to code i cant start trying to make it or at least getting used to how prepare it.
  
 W,A,D to move
 SPACE BAR to attack
